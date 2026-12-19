@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Unless specified, inputs are non-null and within the stated numeric domain.",
+  "Consider the data structures and operations needed before writing code.",
+  "Merge sort: split in half, sort each half recursively, merge the sorted\n  halves. Guaranteed O(n log n), stable, needs O(n) extra space.\n  Quick sort: pick a pivot, partition so smaller values are left of it and\n  larger are right, then recurse on each side. O(n log n) on average and\n  in place. A RANDOM pivot makes the O(n^2) worst case (e.g. already sorted\n  input with a fixed pivot) extremely unlikely."
+]

@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. ListNode is supplied. Reverse only acyclic lists; cycle check supports cyclic lists and null.",
+  "Consider the data structures and operations needed before writing code.",
+  "Floyd's tortoise and hare. A slow pointer moves 1 step, a fast pointer moves\n  2 steps. If there is a cycle, the fast pointer eventually laps the slow one\n  and they meet. If there is no cycle, fast reaches null. Beats the HashSet\n  approach because it needs no extra memory."
+]

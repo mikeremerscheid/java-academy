@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. primesUpTo accepts n <= 1000000; negative n returns empty list.",
+  "Consider the data structures and operations needed before writing code.",
+  "(a) Trial division, but only up to sqrt(n). If n has a factor larger than\n      sqrt(n), it must also have one smaller than sqrt(n). Skip even numbers\n      after checking 2.\n  (b) Sieve of Eratosthenes: assume everything is prime, then for each prime p\n      cross out its multiples starting at p*p. Much faster than calling\n      isPrime() on every number."
+]

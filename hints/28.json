@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Array sorted ascending; any matching index is valid when duplicates exist.",
+  "Consider the data structures and operations needed before writing code.",
+  "Halve the search range each step: compare the middle to the target and\n  discard the half that can't contain it. Compute mid as low + (high-low)/2,\n  NOT (low+high)/2, because the latter can overflow for huge arrays."
+]

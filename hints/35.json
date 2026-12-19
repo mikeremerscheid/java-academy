@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Unless specified, inputs are non-null and within the stated numeric domain.",
+  "Consider the data structures and operations needed before writing code.",
+  "Use a stack. Push every opening bracket. For each closing bracket, the top of\n  the stack must be its matching opener. At the end the stack must be empty.\n  ArrayDeque is the preferred stack in Java (java.util.Stack is legacy and\n  synchronized)."
+]

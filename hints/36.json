@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Use access-order LinkedHashMap or map + doubly linked list. Missing key returns -1. Zero capacity stores nothing; negative capacity rejected.",
+  "Consider the data structures and operations needed before writing code.",
+  "Two options.\n  (A) Java shortcut: LinkedHashMap in access-order mode already tracks\n      recency. Override removeEldestEntry to evict past capacity. Mention\n      this first, it's what you'd write at work.\n  (B) The classic from-scratch design interviewers often want: a HashMap for\n      O(1) lookup plus a doubly linked list for O(1) reordering. The most\n      recently used node sits right after a dummy head; the least recently\n      used sits right before a dummy tail."
+]

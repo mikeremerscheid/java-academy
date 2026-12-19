@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Implement identity and null-safe logical equality. Explain equals/hashCode in review.",
+  "Consider the data structures and operations needed before writing code.",
+  "== on primitives compares values.\n  == on objects compares REFERENCES (are they the exact same object in memory?).\n  .equals() compares logical content, if the class overrides it. String,\n  Integer, List, etc. do. The default Object.equals() is just ==."
+]

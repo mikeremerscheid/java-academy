@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Both methods accept 0 through 92; otherwise throw IllegalArgumentException.",
+  "Consider the data structures and operations needed before writing code.",
+  "Iterative: keep only the last two values. This is the optimal approach.\n  Recursive: the naive version is O(2^n) because it recomputes the same\n  subproblems. Adding memoization (a cache) brings it down to O(n)."
+]

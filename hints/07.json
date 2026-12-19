@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Unless specified, inputs are non-null and within the stated numeric domain.",
+  "Consider the data structures and operations needed before writing code.",
+  "Track seen characters in a HashSet. Set.add() returns false if the item was\n  already present, so it doubles as the duplicate check. Appending to a\n  StringBuilder preserves the original order."
+]

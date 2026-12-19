@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Return nonnegative long values; gcd(0,0)=0. All int inputs supported.",
+  "Consider the data structures and operations needed before writing code.",
+  "Euclid's algorithm: gcd(a, b) = gcd(b, a % b), stopping when b is 0.\n  Then LCM = (a / gcd) * b. Dividing first keeps the intermediate value small\n  and reduces overflow risk."
+]

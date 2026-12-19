@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Positive k rotates right; negative k rotates left. Empty arrays allowed.",
+  "Consider the data structures and operations needed before writing code.",
+  "The three-reversal trick:\n    1. Reverse the whole array     -> [7,6,5,4,3,2,1]\n    2. Reverse the first k items   -> [5,6,7,4,3,2,1]\n    3. Reverse the remaining items -> [5,6,7,1,2,3,4]\n  Reduce k with k % n first, since rotating by n returns the original."
+]

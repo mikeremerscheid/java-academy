@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Use two threads and bounded blocking queue; transfer 1..count in order. count >= 0 and capacity >= 1; otherwise reject.",
+  "Consider the data structures and operations needed before writing code.",
+  "Don't hand-roll wait()/notify() unless asked. BlockingQueue does the\n  coordination: put() blocks when the queue is full, take() blocks when it's\n  empty. To stop cleanly, the producer sends a \"poison pill\" sentinel value\n  that tells the consumer to exit."
+]

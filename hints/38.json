@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Inputs non-null. Return concatenated text without changing originals; join in linear total character count.",
+  "Consider the data structures and operations needed before writing code.",
+  "Once created, a String's contents never change. Methods like toUpperCase()\n  or concat() return a NEW String. Reasons:\n    1. String pool: literals can be safely shared, saving memory, because no\n       one can modify a shared string.\n    2. Security: Strings carry file paths, URLs, DB credentials and class\n       names. Immutability prevents them from being altered after validation.\n    3. Thread safety: immutable objects can be shared across threads without\n       synchronization.\n    4. Hash caching: hashCode() is computed once and cached, which makes\n       String an excellent HashMap key."
+]

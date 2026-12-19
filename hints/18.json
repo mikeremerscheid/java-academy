@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. All int inputs, including Integer.MIN_VALUE.",
+  "Consider the data structures and operations needed before writing code.",
+  "Repeatedly take n % 10 (the last digit) and n / 10 (drop the last digit)."
+]

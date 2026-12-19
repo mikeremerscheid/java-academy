@@ -1,0 +1,380 @@
+[
+  {
+    "id": 1,
+    "title": "REVERSE A STRING",
+    "category": "strings",
+    "cls": "ReverseString",
+    "contract": "Null returns null; inputs use BMP characters (no surrogate pairs). Do not use StringBuilder.reverse() for this exercise.",
+    "tests": 6,
+    "basic": 3
+  },
+  {
+    "id": 2,
+    "title": "PALINDROME STRING",
+    "category": "strings",
+    "cls": "Palindrome",
+    "contract": "Null returns false. Ignore case and non-alphanumeric BMP characters.",
+    "tests": 6,
+    "basic": 3
+  },
+  {
+    "id": 3,
+    "title": "ANAGRAMS",
+    "category": "strings",
+    "cls": "Anagrams",
+    "contract": "Inputs contain ASCII letters only, or null. Ignore case.",
+    "tests": 6,
+    "basic": 3
+  },
+  {
+    "id": 4,
+    "title": "COUNT VOWELS AND CONSONANTS",
+    "category": "strings",
+    "cls": "CountVowels",
+    "contract": "Count ASCII English letters only; null returns [0,0].",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 5,
+    "title": "FIRST NON-REPEATING CHARACTER",
+    "category": "strings",
+    "cls": "FirstNonRepeating",
+    "contract": "Non-null input; compare UTF-16 code units. Return NUL if none.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 6,
+    "title": "CHARACTER FREQUENCY",
+    "category": "strings",
+    "cls": "CharacterFrequency",
+    "contract": "Unless specified, inputs are non-null and within the stated numeric domain.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 7,
+    "title": "REMOVE DUPLICATE CHARACTERS",
+    "category": "strings",
+    "cls": "RemoveDuplicates",
+    "contract": "Unless specified, inputs are non-null and within the stated numeric domain.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 8,
+    "title": "REVERSE WORDS IN A SENTENCE",
+    "category": "strings",
+    "cls": "ReverseWords",
+    "contract": "Unless specified, inputs are non-null and within the stated numeric domain.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 9,
+    "title": "ALL UNIQUE CHARACTERS",
+    "category": "strings",
+    "cls": "UniqueCharacters",
+    "contract": "Non-null input; compare UTF-16 code units.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 10,
+    "title": "PRIME NUMBERS",
+    "category": "numbers",
+    "cls": "PrimeNumbers",
+    "contract": "primesUpTo accepts n <= 1000000; negative n returns empty list.",
+    "tests": 6,
+    "basic": 3
+  },
+  {
+    "id": 11,
+    "title": "FIZZBUZZ",
+    "category": "numbers",
+    "cls": "FizzBuzz",
+    "contract": "Print one line per number; n <= 0 prints nothing. Use n <= 10000.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 12,
+    "title": "FIBONACCI",
+    "category": "numbers",
+    "cls": "Fibonacci",
+    "contract": "Both methods accept 0 through 92; otherwise throw IllegalArgumentException.",
+    "tests": 7,
+    "basic": 4
+  },
+  {
+    "id": 13,
+    "title": "FACTORIAL",
+    "category": "numbers",
+    "cls": "Factorial",
+    "contract": "factorial accepts 0..20; factorialBig accepts nonnegative n. Reject invalid inputs.",
+    "tests": 6,
+    "basic": 3
+  },
+  {
+    "id": 14,
+    "title": "PALINDROME NUMBER",
+    "category": "numbers",
+    "cls": "PalindromeNumber",
+    "contract": "Unless specified, inputs are non-null and within the stated numeric domain.",
+    "tests": 6,
+    "basic": 3
+  },
+  {
+    "id": 15,
+    "title": "ARMSTRONG NUMBER",
+    "category": "numbers",
+    "cls": "ArmstrongNumber",
+    "contract": "Unless specified, inputs are non-null and within the stated numeric domain.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 16,
+    "title": "GCD AND LCM",
+    "category": "numbers",
+    "cls": "GcdLcm",
+    "contract": "Return nonnegative long values; gcd(0,0)=0. All int inputs supported.",
+    "tests": 6,
+    "basic": 3
+  },
+  {
+    "id": 17,
+    "title": "SWAP TWO NUMBERS WITHOUT A TEMP VARIABLE",
+    "category": "numbers",
+    "cls": "SwapNumbers",
+    "contract": "Return the swapped pair; do not use a third local variable for swapping.",
+    "tests": 4,
+    "basic": 2
+  },
+  {
+    "id": 18,
+    "title": "SUM OF DIGITS",
+    "category": "numbers",
+    "cls": "SumDigits",
+    "contract": "All int inputs, including Integer.MIN_VALUE.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 19,
+    "title": "LARGEST AND SECOND LARGEST ELEMENT",
+    "category": "arrays",
+    "cls": "LargestTwo",
+    "contract": "Throw IllegalArgumentException if fewer than two distinct values.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 20,
+    "title": "MISSING NUMBER IN 1..n",
+    "category": "arrays",
+    "cls": "MissingNumber",
+    "contract": "Assume valid input: n >= 1 and n-1 distinct values in 1..n.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 21,
+    "title": "FIND DUPLICATES",
+    "category": "arrays",
+    "cls": "FindDuplicates",
+    "contract": "Unless specified, inputs are non-null and within the stated numeric domain.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 22,
+    "title": "REVERSE AN ARRAY IN PLACE",
+    "category": "arrays",
+    "cls": "ReverseArray",
+    "contract": "Unless specified, inputs are non-null and within the stated numeric domain.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 23,
+    "title": "TWO SUM",
+    "category": "arrays",
+    "cls": "TwoSum",
+    "contract": "Exactly one mathematical solution exists; return indices in either order. Do not reuse an element.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 24,
+    "title": "MERGE TWO SORTED ARRAYS",
+    "category": "arrays",
+    "cls": "MergeSorted",
+    "contract": "Unless specified, inputs are non-null and within the stated numeric domain.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 25,
+    "title": "MOVE ZEROS TO THE END",
+    "category": "arrays",
+    "cls": "MoveZeros",
+    "contract": "Unless specified, inputs are non-null and within the stated numeric domain.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 26,
+    "title": "ROTATE AN ARRAY",
+    "category": "arrays",
+    "cls": "RotateArray",
+    "contract": "Positive k rotates right; negative k rotates left. Empty arrays allowed.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 27,
+    "title": "KADANE'S ALGORITHM (MAXIMUM SUBARRAY SUM)",
+    "category": "arrays",
+    "cls": "MaxSubarray",
+    "contract": "Empty input throws IllegalArgumentException. Assume all contiguous sums fit int.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 28,
+    "title": "BINARY SEARCH",
+    "category": "sorting",
+    "cls": "BinarySearch",
+    "contract": "Array sorted ascending; any matching index is valid when duplicates exist.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 29,
+    "title": "BUBBLE, SELECTION AND INSERTION SORT",
+    "category": "sorting",
+    "cls": "ElementarySorts",
+    "contract": "Unless specified, inputs are non-null and within the stated numeric domain.",
+    "tests": 12,
+    "basic": 6
+  },
+  {
+    "id": 30,
+    "title": "MERGE SORT AND QUICK SORT",
+    "category": "sorting",
+    "cls": "AdvancedSorts",
+    "contract": "Unless specified, inputs are non-null and within the stated numeric domain.",
+    "tests": 8,
+    "basic": 4
+  },
+  {
+    "id": 31,
+    "title": "REVERSE A LINKED LIST",
+    "category": "datastructures",
+    "cls": "ReverseLinkedList",
+    "contract": "ListNode is supplied. Reverse only acyclic lists; cycle check supports cyclic lists and null.",
+    "tests": 4,
+    "basic": 2
+  },
+  {
+    "id": 32,
+    "title": "DETECT A CYCLE IN A LINKED LIST",
+    "category": "datastructures",
+    "cls": "LinkedListCycle",
+    "contract": "ListNode is supplied. Reverse only acyclic lists; cycle check supports cyclic lists and null.",
+    "tests": 4,
+    "basic": 2
+  },
+  {
+    "id": 33,
+    "title": "IMPLEMENT A STACK USING AN ARRAY",
+    "category": "datastructures",
+    "cls": "ArrayStack",
+    "contract": "Use an array. Empty pop/peek throw NoSuchElementException.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 34,
+    "title": "IMPLEMENT A STACK USING A QUEUE",
+    "category": "datastructures",
+    "cls": "QueueStack",
+    "contract": "Use queue operations only. Empty pop/peek throw NoSuchElementException.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 35,
+    "title": "BALANCED PARENTHESES",
+    "category": "datastructures",
+    "cls": "BalancedParentheses",
+    "contract": "Unless specified, inputs are non-null and within the stated numeric domain.",
+    "tests": 6,
+    "basic": 3
+  },
+  {
+    "id": 36,
+    "title": "LRU CACHE",
+    "category": "datastructures",
+    "cls": "LRUCache",
+    "contract": "Use access-order LinkedHashMap or map + doubly linked list. Missing key returns -1. Zero capacity stores nothing; negative capacity rejected.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 37,
+    "title": "DIFFERENCE BETWEEN == AND .equals()",
+    "category": "concepts",
+    "cls": "Equality",
+    "contract": "Implement identity and null-safe logical equality. Explain equals/hashCode in review.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 38,
+    "title": "WHY IS STRING IMMUTABLE?",
+    "category": "concepts",
+    "cls": "StringImmutability",
+    "contract": "Inputs non-null. Return concatenated text without changing originals; join in linear total character count.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 39,
+    "title": "HASHMAP INTERNALS",
+    "category": "concepts",
+    "cls": "SimpleHashMap",
+    "contract": "Implement a generic teaching hash map with chaining; null keys/values allowed; no resize required.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 40,
+    "title": "THREAD-SAFE SINGLETON",
+    "category": "concepts",
+    "cls": "Singleton",
+    "contract": "Private constructor; getInstance returns one instance, including concurrent callers.",
+    "tests": 4,
+    "basic": 2
+  },
+  {
+    "id": 41,
+    "title": "PRODUCER-CONSUMER",
+    "category": "concepts",
+    "cls": "ProducerConsumer",
+    "contract": "Use two threads and bounded blocking queue; transfer 1..count in order. count >= 0 and capacity >= 1; otherwise reject.",
+    "tests": 5,
+    "basic": 3
+  },
+  {
+    "id": 42,
+    "title": "SORT A LIST OF OBJECTS WITH COMPARATOR",
+    "category": "concepts",
+    "cls": "SortPeople",
+    "contract": "Sort mutable list in place, ascending age then name; non-null names and people.",
+    "tests": 4,
+    "basic": 2
+  }
+]

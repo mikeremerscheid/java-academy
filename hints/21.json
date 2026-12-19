@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Unless specified, inputs are non-null and within the stated numeric domain.",
+  "Consider the data structures and operations needed before writing code.",
+  "HashSet for \"seen so far\". If add() returns false, we have seen it before,\n  so it's a duplicate. A second set avoids reporting the same duplicate twice.\n  (If values are guaranteed to be in 1..n, you can use the array itself as the\n  marker by negating visited indexes, achieving O(1) extra space.)"
+]

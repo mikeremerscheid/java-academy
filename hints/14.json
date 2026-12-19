@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Unless specified, inputs are non-null and within the stated numeric domain.",
+  "Consider the data structures and operations needed before writing code.",
+  "Reverse only the second half of the digits and compare it to the first\n  half. This avoids overflow and does half the work of a full reversal.\n  Negatives are never palindromes, and numbers ending in 0 can't be either\n  (unless the number is 0)."
+]

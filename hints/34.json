@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Use queue operations only. Empty pop/peek throw NoSuchElementException.",
+  "Consider the data structures and operations needed before writing code.",
+  "Use ONE queue. On push, add the new element at the back, then rotate the\n  queue by moving every older element behind it. The newest element is now at\n  the front, so pop and peek are plain queue removal/peek.\n  Trade-off: push is O(n), pop is O(1)."
+]

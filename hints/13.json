@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. factorial accepts 0..20; factorialBig accepts nonnegative n. Reject invalid inputs.",
+  "Consider the data structures and operations needed before writing code.",
+  "A simple loop. A long overflows after 20!, so for larger n use BigInteger.\n  Iteration avoids the stack depth of recursion."
+]

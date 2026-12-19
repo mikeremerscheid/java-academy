@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Empty input throws IllegalArgumentException. Assume all contiguous sums fit int.",
+  "Consider the data structures and operations needed before writing code.",
+  "At each element, decide: extend the previous subarray, or start fresh here?\n  If the running sum so far is negative, it only hurts, so start over.\n    current = max(num, current + num)\n    best    = max(best, current)\n  Initialize with the first element (not 0) so all-negative arrays work."
+]

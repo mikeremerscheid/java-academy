@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Sort mutable list in place, ascending age then name; non-null names and people.",
+  "Consider the data structures and operations needed before writing code.",
+  "Comparable: the class defines ONE natural order via compareTo() (inside the\n  class). Comparator: a separate object that defines any custom order\n  (outside the class), so you can have many. Use Comparator.comparing() and\n  thenComparing() for clean, readable chains. Avoid subtracting ints inside a\n  comparator (a - b can overflow); use Integer.compare instead."
+]

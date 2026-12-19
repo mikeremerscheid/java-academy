@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Throw IllegalArgumentException if fewer than two distinct values.",
+  "Consider the data structures and operations needed before writing code.",
+  "Track two variables. For each number: if it beats the largest, the old\n  largest becomes second. Else if it is between second and largest (and not a\n  duplicate of largest), it becomes second. Sorting would cost O(n log n),\n  so this is better."
+]

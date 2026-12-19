@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Unless specified, inputs are non-null and within the stated numeric domain.",
+  "Consider the data structures and operations needed before writing code.",
+  "Walk the string once. Map.merge() adds 1 to an existing count or inserts 1\n  for a new key. LinkedHashMap keeps first-seen order for readable output\n  (a plain HashMap works too but has no guaranteed order)."
+]

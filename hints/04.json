@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Count ASCII English letters only; null returns [0,0].",
+  "Consider the data structures and operations needed before writing code.",
+  "One pass. Lower-case each char, ignore non-letters, and check whether the\n  letter is one of a, e, i, o, u."
+]

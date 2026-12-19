@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Non-null input; compare UTF-16 code units. Return NUL if none.",
+  "Consider the data structures and operations needed before writing code.",
+  "Two passes. Pass 1 counts every character. Pass 2 walks the string in\n  original order and returns the first character whose count is 1."
+]

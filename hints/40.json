@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Private constructor; getInstance returns one instance, including concurrent callers.",
+  "Consider the data structures and operations needed before writing code.",
+  "Three good options, best first:\n    1. Initialization-on-demand holder: lazy, thread-safe, no locking, relies\n       on JVM class loading guarantees. Usually the best choice.\n    2. Enum singleton: the most robust. Safe against reflection and\n       serialization attacks (Joshua Bloch's recommendation).\n    3. Double-checked locking: lazy and fast, but the field MUST be volatile."
+]

@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Print one line per number; n <= 0 prints nothing. Use n <= 10000.",
+  "Consider the data structures and operations needed before writing code.",
+  "Check the combined case (divisible by 15) FIRST, otherwise the Fizz or Buzz\n  branch would catch it early. That ordering is the classic trap."
+]

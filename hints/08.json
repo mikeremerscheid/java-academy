@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Unless specified, inputs are non-null and within the stated numeric domain.",
+  "Consider the data structures and operations needed before writing code.",
+  "Trim, split on one-or-more whitespace characters, then append the words from\n  last to first, separated by a single space."
+]

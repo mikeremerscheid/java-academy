@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Null returns false. Ignore case and non-alphanumeric BMP characters.",
+  "Consider the data structures and operations needed before writing code.",
+  "Two pointers moving inward. Skip characters that are not letters or digits.\n  Compare the rest case-insensitively. No extra string is built, so space\n  is O(1)."
+]

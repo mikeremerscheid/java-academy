@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Implement a generic teaching hash map with chaining; null keys/values allowed; no resize required.",
+  "Consider the data structures and operations needed before writing code.",
+  "- Backed by an array of \"buckets\". The default capacity is 16.\n  - put(key, value): compute key.hashCode(), spread its bits, and take\n    (n - 1) & hash as the bucket index (n is a power of two).\n  - Collisions (different keys, same bucket) are stored as a linked list in\n    that bucket. Since Java 8, a bucket with 8 or more entries (and a table of\n    64+ slots) converts to a balanced red-black tree, so worst-case lookup is\n    O(log n) instead of O(n).\n  - On lookup, find the bucket by hash, then walk it using equals() to find\n    the exact key. That's why hashCode() and equals() must agree.\n  - Resize: when size exceeds capacity * loadFactor (default 0.75), the table\n    doubles and entries are redistributed.\n  - Allows one null key and many null values. NOT thread-safe: use\n    ConcurrentHashMap for concurrent access.\n  - Average get/put: O(1). Worst case: O(log n) with treeified buckets."
+]

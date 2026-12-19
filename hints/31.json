@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. ListNode is supplied. Reverse only acyclic lists; cycle check supports cyclic lists and null.",
+  "Consider the data structures and operations needed before writing code.",
+  "Walk the list with three references (prev, curr, next). At each node, flip\n  its next pointer to point backwards. Save 'next' first or you lose the rest\n  of the list."
+]

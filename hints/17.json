@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Return the swapped pair; do not use a third local variable for swapping.",
+  "Consider the data structures and operations needed before writing code.",
+  "XOR swap. x ^ x = 0 and x ^ 0 = x, so three XORs exchange the values with\n  no overflow risk (unlike the add/subtract trick).\n  Honest note: in production code, just use a temp variable. It's clearer\n  and the JIT compiler optimizes it just as well."
+]

@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Use an array. Empty pop/peek throw NoSuchElementException.",
+  "Consider the data structures and operations needed before writing code.",
+  "Keep an int[] and a 'size' counter that doubles as the index of the next\n  free slot. Doubling the array when full gives amortized O(1) push."
+]

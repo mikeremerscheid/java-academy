@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Unless specified, inputs are non-null and within the stated numeric domain.",
+  "Consider the data structures and operations needed before writing code.",
+  "Keep a \"write\" index for the next slot a non-zero should occupy. Scan the\n  array; each non-zero is copied to the write slot. Fill the remainder with\n  zeros. One pass of writes, no extra array."
+]

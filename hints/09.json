@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Non-null input; compare UTF-16 code units.",
+  "Consider the data structures and operations needed before writing code.",
+  "Use a boolean array indexed by character. If we reach a character already\n  marked, it is a duplicate. Pigeonhole shortcut: a string longer than the\n  alphabet size must contain a repeat, so we can return false immediately."
+]

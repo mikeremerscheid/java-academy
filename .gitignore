@@ -1,0 +1,8 @@
+progress.json
+progress.tmp
+__pycache__/
+.idea/
+*.iml
+target/
+*.class
+.DS_Store

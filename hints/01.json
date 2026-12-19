@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Null returns null; inputs use BMP characters (no surrogate pairs). Do not use StringBuilder.reverse() for this exercise.",
+  "Consider the data structures and operations needed before writing code.",
+  "Convert to a char array, then use two pointers (one at each end) and swap\n  inward until they meet. Only half the string needs to be visited.\n  In real code, new StringBuilder(s).reverse().toString() is a fine one-liner,\n  but interviewers usually want to see the manual version."
+]

@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Exactly one mathematical solution exists; return indices in either order. Do not reuse an element.",
+  "Consider the data structures and operations needed before writing code.",
+  "Brute force checks every pair, O(n^2). Instead, store each number's index in\n  a HashMap as we go. For each number, look up its complement\n  (target - number). If it's already in the map, we found the pair."
+]

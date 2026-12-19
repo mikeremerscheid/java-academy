@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Assume valid input: n >= 1 and n-1 distinct values in 1..n.",
+  "Consider the data structures and operations needed before writing code.",
+  "The sum of 1..n is n(n+1)/2. Subtract the actual sum and what remains is the\n  missing number. Use long to avoid overflow in the formula."
+]

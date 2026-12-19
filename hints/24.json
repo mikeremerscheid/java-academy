@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Unless specified, inputs are non-null and within the stated numeric domain.",
+  "Consider the data structures and operations needed before writing code.",
+  "One pointer per array. Repeatedly take the smaller front element. When one\n  array runs out, copy the rest of the other. This is the \"merge\" step of\n  merge sort."
+]

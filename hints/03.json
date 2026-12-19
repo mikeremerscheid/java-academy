@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Inputs contain ASCII letters only, or null. Ignore case.",
+  "Consider the data structures and operations needed before writing code.",
+  "Sorting both strings works (O(n log n)), but counting is faster. Use an\n  int[26] where we add 1 for each letter of the first string and subtract 1\n  for each letter of the second. If all counts end at 0, they are anagrams.\n  (For full Unicode, swap the array for a HashMap<Character,Integer>.)"
+]

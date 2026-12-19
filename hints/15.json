@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Unless specified, inputs are non-null and within the stated numeric domain.",
+  "Consider the data structures and operations needed before writing code.",
+  "Count the digits first, then sum each digit raised to that power. Use integer\n  multiplication for the power instead of Math.pow to avoid double rounding."
+]

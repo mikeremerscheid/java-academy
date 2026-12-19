@@ -1,0 +1,5 @@
+[
+  "Identify inputs, outputs and edge cases. Unless specified, inputs are non-null and within the stated numeric domain.",
+  "Consider the data structures and operations needed before writing code.",
+  "All three are O(n^2) in the worst case and fine only for small inputs.\n    Bubble:    repeatedly swap adjacent out-of-order pairs. Add a \"swapped\"\n               flag so an already-sorted array finishes in one pass (O(n)).\n    Selection: find the minimum of the unsorted part, put it at the front.\n               Always O(n^2), but does at most n-1 swaps.\n    Insertion: grow a sorted prefix; insert each new element by shifting\n               larger ones right. Best of the three: O(n) on nearly sorted\n               data, and used inside real sorts for small subarrays."
+]
